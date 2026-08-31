@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Intro to Python",
+    "level": "beginner",
+    "duration": "4 weeks",
+    "tags": ["programming", "python"],
+    "prerequisites": []
+  },
+  {
+    "title": "Data Structures in C++",
+    "level": "intermediate",
+    "duration": "6 weeks",
+    "tags": ["programming", "c++", "algorithms"],
+    "prerequisites": ["Intro to C++"]
+  },
+  {
+    "title": "Machine Learning Basics",
+    "level": "intermediate",
+    "duration": "8 weeks",
+    "tags": ["ai", "ml", "python"],
+    "prerequisites": ["Intro to Python"]
+  }
+]
